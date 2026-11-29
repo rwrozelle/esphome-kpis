@@ -15,7 +15,7 @@ def _gh_link(name: str, kind: str, count: int | str) -> str:
     if not count:
         return ""
     if kind == "issue":
-        q = quote(f'is:issue is:open {name}')
+        q = quote(f'is:issue is:open "{name}"')
     else:
         q = quote(f'is:pr is:open label:"component: {name}"')
     return f'<a href="{_GH_ISSUES.format(q=q)}" target="_blank" rel="noopener">{count}</a>'
