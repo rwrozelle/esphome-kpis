@@ -287,25 +287,42 @@ class TestFetchDocsTree:
 
 
 class TestUpdateDocsCache:
-    def _make_get_sequence(self, component_types: dict):
-        """Return a side_effect for get() that simulates repo → branch → tree calls."""
-        calls = [0]
+    def _make_get_sequence(self, component_types: dict, next_types: dict | None = None):
+        """Return a side_effect for get() serving a current and a next docs branch."""
+        trees = {"current": component_types, "next": next_types or {}}
         def fake_get(path, **params):
-            c = calls[0]
-            calls[0] += 1
-            if c == 0:
-                return {"default_branch": "next"}
-            if c == 1:
-                return {"commit": {"commit": {"tree": {"sha": "abc123"}}}}
-            return {
-                "tree": [
-                    {"path": f"src/content/docs/components/{cat}/{name}.mdx"}
-                    for name, cats in component_types.items()
-                    for cat in cats
-                ],
-                "truncated": False,
-            }
+            if path.endswith("/branches/current") or path.endswith("/branches/next"):
+                branch = path.rsplit("/", 1)[1]
+                return {"commit": {"commit": {"tree": {"sha": branch}}}}
+            if "/git/trees/" in path:
+                return {
+                    "tree": [
+                        {"path": f"src/content/docs/components/{cat}/{name}.mdx"}
+                        for name, cats in trees[path.rsplit("/", 1)[1]].items()
+                        for cat in cats
+                    ],
+                    "truncated": False,
+                }
+            return {"default_branch": "current"}
         return fake_get
+
+    def test_next_only_docs_link_to_next_site(self):
+        cache = {"items": {}}
+        fake = self._make_get_sequence({"dht": ["sensor"]}, {"dht": ["sensor"], "gy39": ["sensor"]})
+        with patch("esphome_kpis.github.get", side_effect=fake):
+            update_docs_cache(cache)
+        urls = cache["docs_tree"]["component_urls"]
+        assert urls["dht"] == "https://esphome.io/components/sensor/dht"
+        assert urls["gy39"] == "https://next.esphome.io/components/sensor/gy39"
+        assert cache["docs_tree"]["component_types"]["gy39"] == ["sensor"]
+
+    def test_refetches_cache_without_next(self):
+        fresh = datetime.now(timezone.utc).isoformat()
+        cache = {"docs_tree": {"fetched_at": fresh, "component_types": {}, "component_urls": {}}}
+        fake = self._make_get_sequence({}, {"gy39": ["sensor"]})
+        with patch("esphome_kpis.github.get", side_effect=fake):
+            update_docs_cache(cache)
+        assert "gy39" in cache["docs_tree"]["component_urls"]
 
     def test_fetches_when_cache_empty(self, tmp_path):
         cache = {"items": {}}
@@ -321,6 +338,7 @@ class TestUpdateDocsCache:
                 "fetched_at": fresh,
                 "component_types": {"dht": ["sensor"]},
                 "component_urls": {"dht": "https://esphome.io/components/sensor/dht"},
+                "branches": ["default", "next"],
             }
         }
         with patch("esphome_kpis.github.get") as mock_get:

@@ -19,6 +19,8 @@ ESPHOME_IO_REPO = "esphome/esphome.io"
 _DOCS_PATH_RE = re.compile(r"^src/content/docs/components/([^/]+)/([^/]+)\.mdx?$")
 _DOCS_TOP_RE = re.compile(r"^src/content/docs/components/([^/]+)\.mdx?$")
 _ESPHOME_IO_COMPONENTS = "https://esphome.io/components"
+_NEXT_ESPHOME_IO_COMPONENTS = "https://next.esphome.io/components"
+_DOCS_NEXT_BRANCH = "next"
 _DOCS_TTL_DAYS = 7
 
 _COMPONENT_PREFIX = "component: "
@@ -232,37 +234,38 @@ def _fetch_docs_tree(repo: str) -> tuple[dict[str, list[str]], dict[str, str]]:
       components/<cat>/index.mdx   → <cat> itself at URL components/<cat>
       components/<name>.mdx        → name at URL components/<name>
 
-    Requires 3 API calls: repo info → branch → recursive tree.
+    Reads the default branch, then the next branch, where docs for components
+    not yet released wait; those link to next.esphome.io.
     """
-    repo_info = get(f"repos/{repo}")
-    default_branch = repo_info["default_branch"]
-
-    branch = get(f"repos/{repo}/branches/{default_branch}")
-    tree_sha = branch["commit"]["commit"]["tree"]["sha"]
-
-    tree = get(f"repos/{repo}/git/trees/{tree_sha}", recursive=1)
-    if tree.get("truncated"):
-        print(f"  warning: docs tree was truncated for {repo}")
+    default_branch = get(f"repos/{repo}")["default_branch"]
+    branches = {default_branch: _ESPHOME_IO_COMPONENTS, _DOCS_NEXT_BRANCH: _NEXT_ESPHOME_IO_COMPONENTS}
 
     component_types: dict[str, list[str]] = {}
     component_urls: dict[str, str] = {}
-    for item in tree.get("tree", []):
-        path = item.get("path", "")
-        m = _DOCS_PATH_RE.match(path)
-        if m:
-            category, name = m.group(1), m.group(2)
-            if name == "index":
-                # category/index.mdx — the category component's own docs page
-                component_urls.setdefault(category, f"{_ESPHOME_IO_COMPONENTS}/{category}")
-            else:
-                if category not in component_types.setdefault(name, []):
-                    component_types[name].append(category)
-                component_urls.setdefault(name, f"{_ESPHOME_IO_COMPONENTS}/{category}/{name}")
-            continue
-        m = _DOCS_TOP_RE.match(path)
-        if m:
-            name = m.group(1)
-            component_urls.setdefault(name, f"{_ESPHOME_IO_COMPONENTS}/{name}")
+    for branch_name, base in branches.items():
+        branch = get(f"repos/{repo}/branches/{branch_name}")
+        tree_sha = branch["commit"]["commit"]["tree"]["sha"]
+        tree = get(f"repos/{repo}/git/trees/{tree_sha}", recursive=1)
+        if tree.get("truncated"):
+            print(f"  warning: docs tree was truncated for {repo}@{branch_name}")
+
+        for item in tree.get("tree", []):
+            path = item.get("path", "")
+            m = _DOCS_PATH_RE.match(path)
+            if m:
+                category, name = m.group(1), m.group(2)
+                if name == "index":
+                    # category/index.mdx — the category component's own docs page
+                    component_urls.setdefault(category, f"{base}/{category}")
+                else:
+                    if category not in component_types.setdefault(name, []):
+                        component_types[name].append(category)
+                    component_urls.setdefault(name, f"{base}/{category}/{name}")
+                continue
+            m = _DOCS_TOP_RE.match(path)
+            if m:
+                name = m.group(1)
+                component_urls.setdefault(name, f"{base}/{name}")
 
     return component_types, component_urls
 
@@ -279,7 +282,8 @@ def update_docs_cache(
     docs = cache.setdefault("docs_tree", {})
     fetched_at = docs.get("fetched_at")
 
-    if fetched_at and "component_urls" in docs:
+    # A cache from before next was read has no next pages, so refetch it.
+    if fetched_at and _DOCS_NEXT_BRANCH in docs.get("branches", []):
         age_days = (datetime.now(timezone.utc) - datetime.fromisoformat(fetched_at)).days
         if age_days < _DOCS_TTL_DAYS:
             print(f"  docs tree cache is {age_days}d old (TTL={_DOCS_TTL_DAYS}d), skipping fetch")
@@ -295,6 +299,7 @@ def update_docs_cache(
     docs["fetched_at"] = datetime.now(timezone.utc).isoformat()
     docs["component_types"] = component_types
     docs["component_urls"] = component_urls
+    docs["branches"] = ["default", _DOCS_NEXT_BRANCH]
     print(f"  docs tree: {len(component_types)} documented components")
 
     if cache_path:

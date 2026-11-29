@@ -24,9 +24,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
 
@@ -34,7 +34,7 @@ jobs:
         run: pip install -e .
 
       - name: Restore GitHub API cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: data/github_cache.json
           key: github-api-cache-v2-${{ github.run_id }}
@@ -72,7 +72,7 @@ jobs:
           esphome-kpis-render data/components.json -o _site/index.html
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site/
 
@@ -86,4 +86,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
