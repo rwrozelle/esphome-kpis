@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:30:11.918107+00:00",
+  "generated_at": "2026-11-29T00:36:33.462183+00:00",
   "esphome_releases": [
     {
       "tag": "1.1",
@@ -1638,7 +1638,7 @@
       "type": [
         "sensor"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/sensor/ads131m0x",
       "supported_platforms": [
         "esp32"
       ],
@@ -2564,7 +2564,7 @@
       "type": [
         "beken_irda"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/beken_irda",
       "supported_platforms": [
         "bk72xx"
       ],
@@ -2859,7 +2859,7 @@
       "type": [
         "switch"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/switch/ble",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 2,
@@ -3554,7 +3554,7 @@
         "sensor",
         "text_sensor"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/bq25820",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 4,
@@ -3630,7 +3630,7 @@
       "type": [
         "light"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/light/brizlabs_led_string",
       "supported_platforms": [
         "esp32"
       ],
@@ -3767,7 +3767,7 @@
       "type": [
         "canopen"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/canopen",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 4,
@@ -4273,7 +4273,7 @@
       "type": [
         "touchscreen"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/touchscreen/cst3240",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 2,
@@ -4799,7 +4799,7 @@
       "type": [
         "sensor"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/sensor/derivative",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 4,
@@ -5504,7 +5504,7 @@
         "binary_sensor",
         "sensor"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/entity_transport",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 2,
@@ -6963,7 +6963,7 @@
       "type": [
         "sensor"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/sensor/gy39",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 4,
@@ -8685,7 +8685,7 @@
       "type": [
         "sensor"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/sensor/ld2451",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 3,
@@ -9825,7 +9825,7 @@
       "type": [
         "mcp251xfd"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/canbus/mcp251xfd",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 6,
@@ -10168,7 +10168,7 @@
       "type": [
         "microphone_http_stream"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/microphone_http_stream",
       "supported_platforms": [
         "esp32"
       ],
@@ -10318,7 +10318,7 @@
       "type": [
         "mipi_csi"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/mipi_csi",
       "supported_platforms": [
         "esp32"
       ],
@@ -11189,7 +11189,7 @@
         "switch",
         "text_sensor"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/npm1300",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 4,
@@ -11465,7 +11465,7 @@
       "type": [
         "packet_interface"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/packet_interface",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 3,
@@ -11690,7 +11690,7 @@
       "type": [
         "select"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/audio_adc/pcm1863",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 3,
@@ -11787,7 +11787,7 @@
         "climate",
         "switch"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/climate/pioneer_wt",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 3,
@@ -13112,7 +13112,7 @@
       "type": [
         "button"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/button/rs485_frame",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 8,
@@ -15278,7 +15278,7 @@
       "type": [
         "store_yaml"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/store_yaml",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 9,
@@ -15678,7 +15678,7 @@
       "type": [
         "tcp"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/packet_interface/tcp",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 3,
@@ -16926,7 +16926,7 @@
       "type": [
         "virtual_uart"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/virtual_uart",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 6,
@@ -16981,7 +16981,7 @@
       "type": [
         "sensor"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/sensor/vl53l4cx",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 5,
@@ -17000,7 +17000,7 @@
       "type": [
         "sensor"
       ],
-      "docs_url": null,
+      "docs_url": "https://next.esphome.io/components/sensor/vl6180x",
       "supported_platforms": [],
       "has_tests": true,
       "test_file_count": 5,
