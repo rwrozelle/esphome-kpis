@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:30:17.962548+00:00",
+  "generated_at": "2026-12-01T20:03:27.094894+00:00",
   "esphome_releases": [
     {
       "tag": "1.1",
@@ -1299,14 +1299,14 @@
     }
   ],
   "issue_stats": {
-    "total_issues": 232,
-    "known_issues": 170,
+    "total_issues": 230,
+    "known_issues": 169,
     "new_comp_issues": 0,
-    "unattr_issues": 62,
-    "total_prs": 436,
-    "known_prs": 306,
-    "new_comp_prs": 102,
-    "unattr_prs": 28
+    "unattr_issues": 61,
+    "total_prs": 405,
+    "known_prs": 261,
+    "new_comp_prs": 101,
+    "unattr_prs": 43
   },
   "components": {
     "a01nyub": {
@@ -1578,8 +1578,8 @@
     },
     "ade7953_spi": {
       "version_created": "2023.11.0",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-08",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -1634,7 +1634,7 @@
     "ads131m0x": {
       "version_created": "2026.11.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-28",
+      "last_commit_date": "2026-12-01",
       "type": [
         "sensor"
       ],
@@ -2098,7 +2098,7 @@
     "api": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "api"
       ],
@@ -2112,7 +2112,7 @@
         "@esphome/core"
       ],
       "open_issues": 1,
-      "open_prs": 11
+      "open_prs": 4
     },
     "aqi": {
       "version_created": "2025.12.1",
@@ -2190,8 +2190,8 @@
     },
     "as3935_spi": {
       "version_created": "1.14.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "as3935_spi"
       ],
@@ -2284,8 +2284,8 @@
     },
     "at581x": {
       "version_created": "2024.3.1",
-      "version_last_modified": "2026.10.1",
-      "last_commit_date": "2026-10-31",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "switch"
       ],
@@ -2299,7 +2299,7 @@
         "@X-Ryl669"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "atc_mithermometer": {
       "version_created": "1.16.0",
@@ -2342,7 +2342,7 @@
     "atm90e32": {
       "version_created": "1.14.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -2357,12 +2357,12 @@
         "@descipher"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 1
     },
     "audio": {
       "version_created": "2024.10.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "audio"
       ],
@@ -2378,7 +2378,7 @@
         "@kahrendt"
       ],
       "open_issues": 0,
-      "open_prs": 5
+      "open_prs": 4
     },
     "audio_adc": {
       "version_created": "2025.2.0",
@@ -2420,8 +2420,8 @@
     },
     "audio_file": {
       "version_created": "2026.3.0",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-08",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "audio"
       ],
@@ -2442,7 +2442,7 @@
     "audio_http": {
       "version_created": "2026.4.2",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-12-01",
       "type": [
         "audio"
       ],
@@ -2458,7 +2458,7 @@
         "@kahrendt"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 1
     },
     "axs15231": {
       "version_created": "2024.10.1",
@@ -2678,7 +2678,7 @@
     "binary_sensor": {
       "version_created": "1.11.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-26",
+      "last_commit_date": "2026-11-30",
       "type": [
         "binary_sensor"
       ],
@@ -2692,7 +2692,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 0
     },
     "binary_sensor_map": {
       "version_created": "1.13.1",
@@ -3032,8 +3032,8 @@
     },
     "bluetooth_proxy": {
       "version_created": "2022.8.1",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-01",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "bluetooth"
       ],
@@ -3048,7 +3048,7 @@
         "@jesserockz"
       ],
       "open_issues": 2,
-      "open_prs": 3
+      "open_prs": 2
     },
     "bm8563": {
       "version_created": "2025.11.1",
@@ -3107,8 +3107,8 @@
     },
     "bme280_spi": {
       "version_created": "2023.12.6",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-18",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -3222,8 +3222,8 @@
     },
     "bmi270": {
       "version_created": "2026.6.1",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-22",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "motion",
         "sensor"
@@ -3238,7 +3238,7 @@
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "bmp085": {
       "version_created": "1.13.1",
@@ -3314,8 +3314,8 @@
     },
     "bmp280_spi": {
       "version_created": "2024.9.0",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-18",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -3391,8 +3391,8 @@
     },
     "bmp3xx_spi": {
       "version_created": "2024.5.0",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-06",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -3467,8 +3467,8 @@
     },
     "bmp581_spi": {
       "version_created": "2026.3.2",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-08",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -3525,8 +3525,8 @@
     },
     "bq25186": {
       "version_created": "2026.10.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "binary_sensor",
         "button",
@@ -3543,12 +3543,12 @@
         "@Rapsssito"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "bq25820": {
       "version_created": "2026.11.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "binary_sensor",
         "sensor",
@@ -3564,7 +3564,7 @@
         "@beforeyouknowit"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "bq27220": {
       "version_created": "2026.10.0",
@@ -3763,7 +3763,7 @@
     "canopen": {
       "version_created": "2026.11.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "canopen"
       ],
@@ -3777,7 +3777,7 @@
         "@mrk-its"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 2
     },
     "cap1188": {
       "version_created": "2021.11.1",
@@ -3825,8 +3825,8 @@
     },
     "cc1101": {
       "version_created": "2025.11.3",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-23",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "rf"
       ],
@@ -4127,8 +4127,8 @@
     },
     "copy": {
       "version_created": "2022.2.5",
-      "version_last_modified": "2026.10.1",
-      "last_commit_date": "2026-11-01",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "binary_sensor",
         "button",
@@ -4152,7 +4152,7 @@
         "@OttoWinter"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "counter": {
       "version_created": "2026.9.1",
@@ -4249,8 +4249,8 @@
     },
     "cst226": {
       "version_created": "2024.3.0",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-15",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "touchscreen"
       ],
@@ -4264,7 +4264,7 @@
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "cst3240": {
       "version_created": "2026.11.0",
@@ -4287,8 +4287,8 @@
     },
     "cst328": {
       "version_created": "2026.6.5",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "touchscreen"
       ],
@@ -4302,7 +4302,7 @@
         "@latonita"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "cst816": {
       "version_created": "2024.3.0",
@@ -4688,7 +4688,7 @@
     "debug": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor",
         "text_sensor"
@@ -4709,7 +4709,7 @@
         "@esphome/core"
       ],
       "open_issues": 1,
-      "open_prs": 2
+      "open_prs": 1
     },
     "deep_sleep": {
       "version_created": "1.13.1",
@@ -5144,11 +5144,12 @@
     },
     "ds3231": {
       "version_created": "2026.10.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "binary_sensor",
-        "sensor"
+        "sensor",
+        "time"
       ],
       "docs_url": "https://esphome.io/components/binary_sensor/ds3231",
       "supported_platforms": [],
@@ -5460,8 +5461,8 @@
     },
     "ens160_spi": {
       "version_created": "2024.5.1",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-08",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -5519,7 +5520,7 @@
     "epaper_spi": {
       "version_created": "2025.10.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-28",
+      "last_commit_date": "2026-11-30",
       "type": [
         "display"
       ],
@@ -5674,7 +5675,7 @@
     "esp32": {
       "version_created": "2021.9.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "platform"
       ],
@@ -5689,13 +5690,13 @@
       "codeowners": [
         "@esphome/core"
       ],
-      "open_issues": 60,
-      "open_prs": 12
+      "open_issues": 61,
+      "open_prs": 7
     },
     "esp32_ble": {
       "version_created": "1.19.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "bluetooth"
       ],
@@ -5713,7 +5714,7 @@
         "@Rapsssito"
       ],
       "open_issues": 0,
-      "open_prs": 8
+      "open_prs": 6
     },
     "esp32_ble_beacon": {
       "version_created": "1.13.1",
@@ -5759,7 +5760,7 @@
     "esp32_ble_server": {
       "version_created": "1.19.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-28",
+      "last_commit_date": "2026-11-30",
       "type": [
         "bluetooth"
       ],
@@ -5777,12 +5778,12 @@
         "@Rapsssito"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "esp32_ble_tracker": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "bluetooth"
       ],
@@ -5798,7 +5799,7 @@
         "@bdraco"
       ],
       "open_issues": 0,
-      "open_prs": 4
+      "open_prs": 3
     },
     "esp32_camera": {
       "version_created": "1.13.1",
@@ -5898,7 +5899,7 @@
     "esp32_hosted": {
       "version_created": "2025.6.2",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-24",
+      "last_commit_date": "2026-11-30",
       "type": [
         "update"
       ],
@@ -5940,7 +5941,7 @@
     "esp32_rmt": {
       "version_created": "2024.4.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-24",
+      "last_commit_date": "2026-11-30",
       "type": [
         "esp32_rmt"
       ],
@@ -6022,7 +6023,7 @@
     "esp8266": {
       "version_created": "2021.9.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "platform"
       ],
@@ -6038,7 +6039,7 @@
         "@esphome/core"
       ],
       "open_issues": 13,
-      "open_prs": 4
+      "open_prs": 3
     },
     "esp8266_pwm": {
       "version_created": "1.13.1",
@@ -6109,8 +6110,8 @@
     },
     "esphome": {
       "version_created": "2024.5.1",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-23",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "core"
       ],
@@ -6122,7 +6123,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 0,
-      "open_prs": 4
+      "open_prs": 3
     },
     "espnow": {
       "version_created": "2025.7.5",
@@ -6149,7 +6150,7 @@
     "ethernet": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "ethernet"
       ],
@@ -6163,7 +6164,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 1
     },
     "ethernet_info": {
       "version_created": "2022.10.1",
@@ -6243,8 +6244,8 @@
     },
     "external_components": {
       "version_created": "1.17.2",
-      "version_last_modified": "2026.10.0",
-      "last_commit_date": "2026-10-23",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "core"
       ],
@@ -6320,8 +6321,8 @@
     },
     "factory_reset": {
       "version_created": "2022.9.1",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-22",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "core"
       ],
@@ -6341,12 +6342,12 @@
         "@anatoly-savchenkov"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "fan": {
       "version_created": "1.11.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-26",
+      "last_commit_date": "2026-11-30",
       "type": [
         "fan"
       ],
@@ -6358,7 +6359,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 2
     },
     "fastled_base": {
       "version_created": "1.13.1",
@@ -6415,8 +6416,8 @@
     },
     "feedback": {
       "version_created": "2022.8.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-22",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "cover"
       ],
@@ -6430,7 +6431,7 @@
         "@ianchi"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 1
     },
     "file": {
       "version_created": "2026.6.5",
@@ -6767,8 +6768,8 @@
     },
     "gpio_expander": {
       "version_created": "2024.9.1",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-04",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "gpio_expander"
       ],
@@ -6842,8 +6843,8 @@
     },
     "gree": {
       "version_created": "2023.10.3",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-04",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "climate",
         "switch"
@@ -6858,7 +6859,7 @@
         "@orestismers"
       ],
       "open_issues": 0,
-      "open_prs": 8
+      "open_prs": 7
     },
     "grove_gas_mc_v2": {
       "version_created": "2024.10.0",
@@ -6938,8 +6939,8 @@
     },
     "gt911": {
       "version_created": "2023.12.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "touchscreen"
       ],
@@ -6953,8 +6954,27 @@
         "@clydebarrow",
         "@jesserockz"
       ],
+      "open_issues": 1,
+      "open_prs": 0
+    },
+    "gt9895": {
+      "version_created": "2026.11.1",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
+      "type": [
+        "touchscreen"
+      ],
+      "docs_url": null,
+      "supported_platforms": [],
+      "has_tests": true,
+      "test_file_count": 2,
+      "has_codeowners": true,
+      "codeowners_count": 1,
+      "codeowners": [
+        "@clydebarrow"
+      ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "gy39": {
       "version_created": "2026.11.0",
@@ -7296,8 +7316,8 @@
     },
     "hlw8012": {
       "version_created": "1.13.1",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -7309,7 +7329,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "hlw8032": {
       "version_created": "2025.11.5",
@@ -7426,7 +7446,7 @@
     "homeassistant": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-25",
+      "last_commit_date": "2026-11-30",
       "type": [
         "binary_sensor",
         "button",
@@ -7450,7 +7470,7 @@
         "@OttoWinter"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "honeywell_hih_i2c": {
       "version_created": "2023.12.8",
@@ -7512,7 +7532,7 @@
     "host": {
       "version_created": "2023.5.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-12-01",
       "type": [
         "platform"
       ],
@@ -7607,7 +7627,7 @@
       "has_codeowners": false,
       "codeowners_count": 0,
       "codeowners": [],
-      "open_issues": 0,
+      "open_issues": 1,
       "open_prs": 3
     },
     "htu21d": {
@@ -7744,8 +7764,8 @@
     },
     "i2c": {
       "version_created": "1.13.1",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-23",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "i2c"
       ],
@@ -7767,7 +7787,7 @@
         "@esphome/core"
       ],
       "open_issues": 1,
-      "open_prs": 3
+      "open_prs": 2
     },
     "i2c_device": {
       "version_created": "2024.10.2",
@@ -7790,8 +7810,8 @@
     },
     "i2s_audio": {
       "version_created": "2022.6.0",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-12",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "microphone",
         "speaker"
@@ -7812,8 +7832,8 @@
     },
     "i2s_clockless_led_strip": {
       "version_created": "2026.10.0",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-09",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "light"
       ],
@@ -7852,9 +7872,10 @@
     },
     "icm20689": {
       "version_created": "2026.10.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
+        "motion",
         "sensor"
       ],
       "docs_url": "https://esphome.io/components/motion/icm20689",
@@ -7867,7 +7888,7 @@
         "@lboue"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "icnt86": {
       "version_created": "2026.9.1",
@@ -7964,7 +7985,7 @@
     "improv_ble": {
       "version_created": "2026.9.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-28",
+      "last_commit_date": "2026-11-30",
       "type": [
         "binary_sensor",
         "output"
@@ -7979,26 +8000,26 @@
         "@jesserockz"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "improv_serial": {
       "version_created": "2021.11.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-28",
+      "last_commit_date": "2026-11-30",
       "type": [
         "network"
       ],
       "docs_url": "https://esphome.io/components/improv_serial",
       "supported_platforms": [],
       "has_tests": true,
-      "test_file_count": 14,
+      "test_file_count": 15,
       "has_codeowners": true,
       "codeowners_count": 1,
       "codeowners": [
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 0
     },
     "ina219": {
       "version_created": "1.13.1",
@@ -8096,8 +8117,8 @@
     },
     "ina2xx_spi": {
       "version_created": "2024.5.1",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-08",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -8207,8 +8228,8 @@
     },
     "integration": {
       "version_created": "1.13.1",
-      "version_last_modified": "2026.10.1",
-      "last_commit_date": "2026-11-01",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "sensor"
       ],
@@ -8326,8 +8347,8 @@
     },
     "it8951": {
       "version_created": "2026.6.3",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "display"
       ],
@@ -8343,7 +8364,7 @@
         "@Passific"
       ],
       "open_issues": 3,
-      "open_prs": 7
+      "open_prs": 6
     },
     "jsn_sr04t": {
       "version_created": "2024.3.1",
@@ -8366,8 +8387,8 @@
     },
     "json": {
       "version_created": "1.13.1",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-23",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "json"
       ],
@@ -8381,7 +8402,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "kalman_combinator": {
       "version_created": "2022.1.1",
@@ -8662,7 +8683,7 @@
     "ld2450": {
       "version_created": "2025.2.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-25",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -8676,7 +8697,7 @@
         "@hareeshmu"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "ld2451": {
       "version_created": "2026.11.1",
@@ -8781,8 +8802,8 @@
     },
     "ld600x": {
       "version_created": "2026.10.2",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "ld600x"
       ],
@@ -8823,7 +8844,7 @@
     "libretiny": {
       "version_created": "2023.8.3",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-12-01",
       "type": [
         "platform"
       ],
@@ -8839,7 +8860,7 @@
         "@kuba2k2"
       ],
       "open_issues": 0,
-      "open_prs": 10
+      "open_prs": 11
     },
     "libretiny_pwm": {
       "version_created": "2023.8.3",
@@ -8865,7 +8886,7 @@
     "light": {
       "version_created": "1.11.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-30",
+      "last_commit_date": "2026-12-01",
       "type": [
         "light"
       ],
@@ -8960,9 +8981,9 @@
       "open_prs": 0
     },
     "lis2dw12_spi": {
-      "version_created": "2026.9.1",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-13",
+      "version_created": "2026.10.0",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "lis2dw12_spi"
       ],
@@ -8980,9 +9001,10 @@
     },
     "lis3dh": {
       "version_created": "2026.10.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
+        "motion",
         "sensor"
       ],
       "docs_url": "https://esphome.io/components/motion/lis3dh",
@@ -8995,7 +9017,7 @@
         "@zebble"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 2
     },
     "lm75b": {
       "version_created": "2025.10.0",
@@ -9121,7 +9143,7 @@
     "logger": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "logger"
       ],
@@ -9145,7 +9167,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 4
+      "open_prs": 1
     },
     "lp5562": {
       "version_created": "2026.10.0",
@@ -9187,8 +9209,8 @@
     },
     "lsm6ds": {
       "version_created": "2026.6.1",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "motion",
         "sensor"
@@ -9203,7 +9225,7 @@
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "ltr390": {
       "version_created": "2021.9.2",
@@ -9290,9 +9312,9 @@
       "open_prs": 10
     },
     "lzss": {
-      "version_created": "2026.11.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-24",
+      "version_created": "2026.11.1",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "lzss"
       ],
@@ -9484,7 +9506,7 @@
     "max31856": {
       "version_created": "1.14.4",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-28",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -9501,7 +9523,7 @@
     "max31865": {
       "version_created": "1.14.3",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-28",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -9703,8 +9725,8 @@
     },
     "mcp23s08": {
       "version_created": "1.16.0",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-08",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "gpio_expander"
       ],
@@ -9723,8 +9745,8 @@
     },
     "mcp23s17": {
       "version_created": "1.16.0",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-08",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "gpio_expander"
       ],
@@ -9801,7 +9823,7 @@
     "mcp2515": {
       "version_created": "1.16.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "canbus"
       ],
@@ -10098,7 +10120,7 @@
     "micro_wake_word": {
       "version_created": "2024.2.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-24",
+      "last_commit_date": "2026-11-30",
       "type": [
         "audio"
       ],
@@ -10119,8 +10141,8 @@
     },
     "micronova": {
       "version_created": "2023.11.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "button",
         "number",
@@ -10164,7 +10186,7 @@
     "microphone_http_stream": {
       "version_created": "2026.11.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-25",
+      "last_commit_date": "2026-12-01",
       "type": [
         "microphone_http_stream"
       ],
@@ -10203,8 +10225,8 @@
     },
     "mics_5524": {
       "version_created": "2026.10.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-22",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -10218,7 +10240,7 @@
         "@nliaudat"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "midea": {
       "version_created": "2021.9.0",
@@ -10314,23 +10336,23 @@
     "mipi_csi": {
       "version_created": "2026.11.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-26",
+      "last_commit_date": "2026-11-30",
       "type": [
-        "mipi_csi"
+        "display"
       ],
       "docs_url": "https://next.esphome.io/components/mipi_csi",
       "supported_platforms": [
         "esp32"
       ],
       "has_tests": true,
-      "test_file_count": 7,
+      "test_file_count": 8,
       "has_codeowners": true,
       "codeowners_count": 1,
       "codeowners": [
         "@Horstexplorer"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "mipi_dsi": {
       "version_created": "2025.7.4",
@@ -10349,7 +10371,7 @@
         "@clydebarrow"
       ],
       "open_issues": 2,
-      "open_prs": 7
+      "open_prs": 8
     },
     "mipi_rgb": {
       "version_created": "2025.7.4",
@@ -10372,8 +10394,8 @@
     },
     "mipi_spi": {
       "version_created": "2025.5.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "display",
         "light"
@@ -10387,8 +10409,8 @@
       "codeowners": [
         "@clydebarrow"
       ],
-      "open_issues": 3,
-      "open_prs": 5
+      "open_issues": 2,
+      "open_prs": 4
     },
     "mistral_ir": {
       "version_created": "2026.10.0",
@@ -10449,8 +10471,8 @@
     },
     "mixer": {
       "version_created": "2025.2.0",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-11",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "speaker"
       ],
@@ -10466,8 +10488,8 @@
     },
     "mk2pvrouter": {
       "version_created": "2026.8.2",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -10481,7 +10503,7 @@
         "@FredM67"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "mlx90393": {
       "version_created": "2022.1.4",
@@ -10597,8 +10619,8 @@
     },
     "modbus_controller": {
       "version_created": "2021.9.2",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-23",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "binary_sensor",
         "number",
@@ -10661,7 +10683,7 @@
     "modem": {
       "version_created": "2026.10.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-26",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor",
         "text_sensor"
@@ -10677,8 +10699,8 @@
       "codeowners": [
         "@oarcher"
       ],
-      "open_issues": 2,
-      "open_prs": 2
+      "open_issues": 1,
+      "open_prs": 0
     },
     "monochromatic": {
       "version_created": "1.13.1",
@@ -10757,8 +10779,8 @@
     },
     "motion": {
       "version_created": "2026.6.1",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -10772,7 +10794,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 0
     },
     "mpl3115a2": {
       "version_created": "2022.9.1",
@@ -10849,7 +10871,7 @@
     "mqtt": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "mqtt"
       ],
@@ -10868,7 +10890,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 3,
-      "open_prs": 9
+      "open_prs": 7
     },
     "mqtt_subscribe": {
       "version_created": "1.13.1",
@@ -11057,7 +11079,7 @@
     "network": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-26",
+      "last_commit_date": "2026-11-30",
       "type": [
         "network"
       ],
@@ -11204,7 +11226,7 @@
     "nrf52": {
       "version_created": "2025.7.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-28",
+      "last_commit_date": "2026-11-30",
       "type": [
         "platform"
       ],
@@ -11259,7 +11281,7 @@
     "number": {
       "version_created": "1.20.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-28",
+      "last_commit_date": "2026-11-30",
       "type": [
         "number"
       ],
@@ -11273,7 +11295,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "one_wire": {
       "version_created": "2024.6.0",
@@ -11296,8 +11318,8 @@
     },
     "online_image": {
       "version_created": "2024.8.0",
-      "version_last_modified": "2026.10.0",
-      "last_commit_date": "2026-10-26",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "display"
       ],
@@ -11312,12 +11334,12 @@
         "@guillempages"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "opentherm": {
       "version_created": "2024.9.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-22",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "binary_sensor",
         "number",
@@ -11338,7 +11360,7 @@
         "@olegtarasov"
       ],
       "open_issues": 1,
-      "open_prs": 2
+      "open_prs": 1
     },
     "openthread": {
       "version_created": "2025.6.0",
@@ -11401,7 +11423,7 @@
     "ota": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-25",
+      "last_commit_date": "2026-11-30",
       "type": [
         "ota"
       ],
@@ -11420,12 +11442,12 @@
         "@esphome/core"
       ],
       "open_issues": 2,
-      "open_prs": 2
+      "open_prs": 1
     },
     "output": {
       "version_created": "1.11.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "output"
       ],
@@ -11443,8 +11465,8 @@
     },
     "packages": {
       "version_created": "1.15.0",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-12",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "core"
       ],
@@ -11461,7 +11483,7 @@
     "packet_interface": {
       "version_created": "2026.10.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "packet_transport"
       ],
@@ -11475,12 +11497,12 @@
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 2
     },
     "packet_transport": {
       "version_created": "2025.4.2",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-11",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "binary_sensor",
         "sensor"
@@ -11495,7 +11517,7 @@
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 1
     },
     "panasonic_ir": {
       "version_created": "2026.10.2",
@@ -11684,11 +11706,11 @@
       "open_prs": 0
     },
     "pcm1863": {
-      "version_created": "2026.10.2",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-17",
+      "version_created": "2026.11.0",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
-        "select"
+        "audio_adc"
       ],
       "docs_url": "https://next.esphome.io/components/audio_adc/pcm1863",
       "supported_platforms": [],
@@ -12193,8 +12215,8 @@
     },
     "provisioning": {
       "version_created": "2026.6.5",
-      "version_last_modified": "2026.10.0",
-      "last_commit_date": "2026-10-26",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "provisioning"
       ],
@@ -12212,8 +12234,8 @@
     },
     "psram": {
       "version_created": "2022.1.1",
-      "version_last_modified": "2026.10.0",
-      "last_commit_date": "2026-10-22",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "core"
       ],
@@ -12229,12 +12251,12 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 0
     },
     "pulse_counter": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-27",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -12246,7 +12268,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "pulse_meter": {
       "version_created": "1.17.0",
@@ -12307,8 +12329,8 @@
     },
     "pylontech": {
       "version_created": "2023.12.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "sensor",
         "text_sensor"
@@ -12397,8 +12419,8 @@
     },
     "qmc5883l": {
       "version_created": "1.14.4",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-22",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "sensor"
       ],
@@ -12414,8 +12436,8 @@
     },
     "qmi8658": {
       "version_created": "2026.6.4",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "motion",
         "sensor"
@@ -12430,7 +12452,7 @@
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "qmp6988": {
       "version_created": "2022.3.0",
@@ -12626,8 +12648,8 @@
     },
     "rc522_spi": {
       "version_created": "1.16.0",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-08",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "binary_sensor"
       ],
@@ -12701,7 +12723,7 @@
     "remote_base": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-27",
+      "last_commit_date": "2026-11-30",
       "type": [
         "binary_sensor"
       ],
@@ -12777,8 +12799,8 @@
     },
     "resampler": {
       "version_created": "2025.2.0",
-      "version_last_modified": "2026.10.1",
-      "last_commit_date": "2026-10-27",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "microphone",
         "speaker"
@@ -12959,8 +12981,8 @@
     },
     "router": {
       "version_created": "2026.5.2",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-09",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "speaker"
       ],
@@ -13106,9 +13128,9 @@
       "open_prs": 0
     },
     "rs485_frame": {
-      "version_created": "2026.10.2",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-10",
+      "version_created": "2026.11.0",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "button"
       ],
@@ -13146,7 +13168,7 @@
     "rtsp_server": {
       "version_created": "2026.10.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-30",
+      "last_commit_date": "2026-12-01",
       "type": [
         "rtsp_server"
       ],
@@ -13162,7 +13184,7 @@
         "@max246"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 2
     },
     "rtttl": {
       "version_created": "1.15.0",
@@ -13183,7 +13205,7 @@
         "@ximex"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "runtime_image": {
       "version_created": "2026.2.0",
@@ -13435,7 +13457,7 @@
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "sdm_meter": {
       "version_created": "1.19.0",
@@ -13600,7 +13622,7 @@
     "select": {
       "version_created": "1.20.4",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-28",
+      "last_commit_date": "2026-11-30",
       "type": [
         "select"
       ],
@@ -13697,7 +13719,7 @@
     "sendspin": {
       "version_created": "2026.4.2",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-23",
+      "last_commit_date": "2026-12-01",
       "type": [
         "image",
         "media_player",
@@ -13717,7 +13739,7 @@
       "codeowners": [
         "@kahrendt"
       ],
-      "open_issues": 3,
+      "open_issues": 2,
       "open_prs": 2
     },
     "senseair": {
@@ -13759,7 +13781,7 @@
     "sensor": {
       "version_created": "1.11.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-25",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -13773,12 +13795,12 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 4
+      "open_prs": 2
     },
     "serial_proxy": {
       "version_created": "2026.3.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-27",
+      "last_commit_date": "2026-11-30",
       "type": [
         "serial_proxy"
       ],
@@ -13792,7 +13814,7 @@
         "@kbx81"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 1
     },
     "servo": {
       "version_created": "1.13.1",
@@ -13986,8 +14008,8 @@
     },
     "sht3xd": {
       "version_created": "1.13.1",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -14000,8 +14022,8 @@
       "codeowners": [
         "@mrtoy-me"
       ],
-      "open_issues": 2,
-      "open_prs": 1
+      "open_issues": 1,
+      "open_prs": 0
     },
     "sht4x": {
       "version_created": "1.17.0",
@@ -14324,8 +14346,8 @@
     },
     "snapshot": {
       "version_created": "2026.9.0",
-      "version_last_modified": "2026.10.0",
-      "last_commit_date": "2026-10-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "display"
       ],
@@ -14365,7 +14387,7 @@
     "socket": {
       "version_created": "2021.9.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-27",
+      "last_commit_date": "2026-11-30",
       "type": [
         "socket"
       ],
@@ -14379,7 +14401,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 5
+      "open_prs": 4
     },
     "sonoff_d1": {
       "version_created": "2022.4.0",
@@ -14461,8 +14483,8 @@
     },
     "spa06_spi": {
       "version_created": "2026.3.1",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-08",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -14500,7 +14522,7 @@
     "speaker": {
       "version_created": "2023.5.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-12-01",
       "type": [
         "speaker"
       ],
@@ -14515,12 +14537,12 @@
         "@kahrendt"
       ],
       "open_issues": 3,
-      "open_prs": 6
+      "open_prs": 7
     },
     "speaker_source": {
       "version_created": "2026.3.0",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-08",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "media_player"
       ],
@@ -14536,7 +14558,7 @@
         "@kahrendt"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 1
     },
     "speed": {
       "version_created": "1.13.1",
@@ -14558,7 +14580,7 @@
     "spi": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "spi"
       ],
@@ -14578,7 +14600,7 @@
         "@esphome/core"
       ],
       "open_issues": 1,
-      "open_prs": 2
+      "open_prs": 1
     },
     "spi_device": {
       "version_created": "2023.9.0",
@@ -14956,9 +14978,9 @@
       "open_prs": 0
     },
     "st25r_spi": {
-      "version_created": "2026.9.1",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-19",
+      "version_created": "2026.10.0",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "st25r_spi"
       ],
@@ -15238,7 +15260,7 @@
     "stm32": {
       "version_created": "2026.11.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-24",
+      "last_commit_date": "2026-11-30",
       "type": [
         "stm32"
       ],
@@ -15252,7 +15274,7 @@
         "@rwrozelle"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 3
     },
     "storage": {
       "version_created": "2026.11.1",
@@ -15409,7 +15431,7 @@
     "sx1231": {
       "version_created": "2026.11.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-12-01",
       "type": [
         "sx1231"
       ],
@@ -15428,7 +15450,7 @@
     "sx126x": {
       "version_created": "2025.7.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-12-01",
       "type": [
         "rf"
       ],
@@ -15442,12 +15464,12 @@
         "@swoboda1337"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 2
     },
     "sx127x": {
       "version_created": "2025.6.3",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-30",
+      "last_commit_date": "2026-12-01",
       "type": [
         "rf"
       ],
@@ -15461,7 +15483,7 @@
         "@swoboda1337"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 2
     },
     "sx1509": {
       "version_created": "1.14.0",
@@ -15498,7 +15520,7 @@
         "@linkedupbits"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "syslog": {
       "version_created": "2025.4.2",
@@ -15521,8 +15543,8 @@
     },
     "systa_bus": {
       "version_created": "2026.9.1",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor",
         "text_sensor"
@@ -15530,14 +15552,14 @@
       "docs_url": "https://esphome.io/components/systa_bus",
       "supported_platforms": [],
       "has_tests": true,
-      "test_file_count": 2,
+      "test_file_count": 3,
       "has_codeowners": true,
       "codeowners_count": 1,
       "codeowners": [
         "@Mat931"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "t6615": {
       "version_created": "1.20.2",
@@ -15618,8 +15640,8 @@
     },
     "tca8418": {
       "version_created": "2026.10.0",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-04",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "binary_sensor"
       ],
@@ -15693,11 +15715,11 @@
       "open_prs": 0
     },
     "tcp": {
-      "version_created": "2026.10.2",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-16",
+      "version_created": "2026.11.0",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
-        "tcp"
+        "packet_interface"
       ],
       "docs_url": "https://next.esphome.io/components/packet_interface/tcp",
       "supported_platforms": [],
@@ -15809,7 +15831,7 @@
     "template": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-12-01",
       "type": [
         "alarm_control_panel",
         "binary_sensor",
@@ -15839,7 +15861,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 0,
-      "open_prs": 4
+      "open_prs": 3
     },
     "text": {
       "version_created": "2023.10.4",
@@ -15863,7 +15885,7 @@
     "text_sensor": {
       "version_created": "1.11.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-25",
+      "last_commit_date": "2026-11-30",
       "type": [
         "text_sensor"
       ],
@@ -15875,7 +15897,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "tfluna": {
       "version_created": "2026.9.1",
@@ -15990,23 +16012,23 @@
       "open_prs": 0
     },
     "tinyusb_keyboard": {
-      "version_created": "2026.9.1",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-12",
+      "version_created": "2026.10.0",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
-        "tinyusb_keyboard"
+        "binary_sensor"
       ],
       "docs_url": "https://esphome.io/components/tinyusb_keyboard",
       "supported_platforms": [],
       "has_tests": true,
-      "test_file_count": 2,
+      "test_file_count": 3,
       "has_codeowners": true,
       "codeowners_count": 1,
       "codeowners": [
         "@frederikbolding"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "tlc59208f": {
       "version_created": "1.14.0",
@@ -16027,8 +16049,8 @@
     },
     "tlc5947": {
       "version_created": "1.20.2",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "output"
       ],
@@ -16042,12 +16064,12 @@
         "@rnauber"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "tlc5971": {
       "version_created": "2024.4.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "output"
       ],
@@ -16061,7 +16083,7 @@
         "@IJIJI"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "tm1621": {
       "version_created": "2022.9.1",
@@ -16181,7 +16203,7 @@
     "tmp102": {
       "version_created": "1.16.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-28",
+      "last_commit_date": "2026-11-30",
       "type": [
         "sensor"
       ],
@@ -16295,8 +16317,8 @@
     },
     "total_daily_energy": {
       "version_created": "1.13.1",
-      "version_last_modified": "2026.9.1",
-      "last_commit_date": "2026-10-18",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "sensor"
       ],
@@ -16326,6 +16348,25 @@
       "codeowners": [
         "@jesserockz",
         "@nielsnl68"
+      ],
+      "open_issues": 0,
+      "open_prs": 0
+    },
+    "tps65185": {
+      "version_created": "2026.11.1",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
+      "type": [
+        "sensor"
+      ],
+      "docs_url": null,
+      "supported_platforms": [],
+      "has_tests": true,
+      "test_file_count": 2,
+      "has_codeowners": true,
+      "codeowners_count": 1,
+      "codeowners": [
+        "@clydebarrow"
       ],
       "open_issues": 0,
       "open_prs": 0
@@ -16368,8 +16409,8 @@
     },
     "tt21100": {
       "version_created": "2023.7.0",
-      "version_last_modified": "2026.10.0",
-      "last_commit_date": "2026-10-26",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "touchscreen"
       ],
@@ -16383,7 +16424,7 @@
         "@kroimon"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "ttp229_bsf": {
       "version_created": "1.13.1",
@@ -16469,7 +16510,7 @@
     "uart": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-28",
+      "last_commit_date": "2026-11-30",
       "type": [
         "uart"
       ],
@@ -16489,7 +16530,7 @@
         "@esphome/core"
       ],
       "open_issues": 1,
-      "open_prs": 8
+      "open_prs": 11
     },
     "uart_mux": {
       "version_created": "2026.9.0",
@@ -16589,8 +16630,8 @@
     },
     "ufm01": {
       "version_created": "2026.6.1",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-21",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "binary_sensor",
         "sensor",
@@ -16766,8 +16807,8 @@
     },
     "usb_host": {
       "version_created": "2025.5.1",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-23",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "usb"
       ],
@@ -16783,12 +16824,12 @@
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 4
+      "open_prs": 1
     },
     "usb_uart": {
       "version_created": "2025.5.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-27",
+      "last_commit_date": "2026-11-30",
       "type": [
         "usb"
       ],
@@ -16802,7 +16843,7 @@
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 1
     },
     "valve": {
       "version_created": "2024.4.2",
@@ -16825,8 +16866,8 @@
     },
     "vbus": {
       "version_created": "2023.2.0",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-23",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "binary_sensor",
         "sensor"
@@ -16841,7 +16882,7 @@
         "@ssieb"
       ],
       "open_issues": 0,
-      "open_prs": 17
+      "open_prs": 16
     },
     "veml3235": {
       "version_created": "2023.12.7",
@@ -17191,7 +17232,7 @@
     "web_server": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-25",
+      "last_commit_date": "2026-11-30",
       "type": [
         "web_server"
       ],
@@ -17204,17 +17245,17 @@
         "rtl87xx"
       ],
       "has_tests": true,
-      "test_file_count": 25,
+      "test_file_count": 27,
       "has_codeowners": false,
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 4,
-      "open_prs": 12
+      "open_prs": 9
     },
     "web_server_base": {
       "version_created": "1.13.6",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-25",
+      "last_commit_date": "2026-11-30",
       "type": [
         "web_server"
       ],
@@ -17228,12 +17269,12 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 2
     },
     "web_server_idf": {
       "version_created": "2023.7.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-25",
+      "last_commit_date": "2026-11-30",
       "type": [
         "web_server"
       ],
@@ -17249,7 +17290,7 @@
         "@dentra"
       ],
       "open_issues": 1,
-      "open_prs": 1
+      "open_prs": 2
     },
     "weikai": {
       "version_created": "2024.4.2",
@@ -17327,7 +17368,7 @@
         "@Rodrigoah"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "whynter": {
       "version_created": "2022.8.0",
@@ -17370,7 +17411,7 @@
     "wifi": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "wifi"
       ],
@@ -17386,7 +17427,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 1,
-      "open_prs": 5
+      "open_prs": 3
     },
     "wifi_info": {
       "version_created": "1.13.1",
@@ -18235,7 +18276,7 @@
     "zephyr": {
       "version_created": "2025.7.0",
       "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-29",
+      "last_commit_date": "2026-11-30",
       "type": [
         "platform"
       ],
@@ -18255,8 +18296,8 @@
     },
     "zephyr_ble_server": {
       "version_created": "2025.10.2",
-      "version_last_modified": "2026.10.2",
-      "last_commit_date": "2026-11-11",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "bluetooth"
       ],
@@ -18313,8 +18354,8 @@
     },
     "zephyr_pwm": {
       "version_created": "2026.7.4",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-19",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "output"
       ],
@@ -18353,8 +18394,8 @@
     },
     "zigbee": {
       "version_created": "2025.12.5",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-23",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-12-01",
       "type": [
         "zigbee"
       ],
@@ -18364,7 +18405,7 @@
         "zephyr"
       ],
       "has_tests": true,
-      "test_file_count": 10,
+      "test_file_count": 11,
       "has_codeowners": true,
       "codeowners_count": 2,
       "codeowners": [
@@ -18395,8 +18436,8 @@
     },
     "zwave_proxy": {
       "version_created": "2025.9.1",
-      "version_last_modified": "2026.11.0",
-      "last_commit_date": "2026-11-23",
+      "version_last_modified": "2026.11.1",
+      "last_commit_date": "2026-11-30",
       "type": [
         "zwave"
       ],
@@ -18410,7 +18451,7 @@
         "@kbx81"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "zyaura": {
       "version_created": "1.14.0",
