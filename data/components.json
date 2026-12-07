@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:19:32.712476+00:00",
+  "generated_at": "2026-12-07T14:04:46.115015+00:00",
   "esphome_releases": [
     {
       "tag": "1.1",
@@ -1303,12 +1303,12 @@
     }
   ],
   "issue_stats": {
-    "total_issues": 230,
-    "known_issues": 172,
+    "total_issues": 226,
+    "known_issues": 168,
     "new_comp_issues": 0,
     "unattr_issues": 58,
-    "total_prs": 427,
-    "known_prs": 292,
+    "total_prs": 429,
+    "known_prs": 294,
     "new_comp_prs": 105,
     "unattr_prs": 30
   },
@@ -2916,7 +2916,7 @@
         "@Bl00d-B0b"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 4
     },
     "ble_midi": {
       "version_created": "2026.10.1",
@@ -3031,7 +3031,7 @@
         "@jesserockz"
       ],
       "open_issues": 0,
-      "open_prs": 4
+      "open_prs": 5
     },
     "bluetooth_proxy": {
       "version_created": "2022.8.1",
@@ -3050,8 +3050,8 @@
         "@bdraco",
         "@jesserockz"
       ],
-      "open_issues": 3,
-      "open_prs": 2
+      "open_issues": 2,
+      "open_prs": 4
     },
     "bm8563": {
       "version_created": "2025.11.1",
@@ -5718,7 +5718,7 @@
     "esp32_ble": {
       "version_created": "1.19.0",
       "version_last_modified": "2026.11.2",
-      "last_commit_date": "2026-12-06",
+      "last_commit_date": "2026-12-07",
       "type": [
         "bluetooth"
       ],
@@ -5800,7 +5800,7 @@
         "@Rapsssito"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "esp32_ble_tracker": {
       "version_created": "1.13.1",
@@ -7673,7 +7673,7 @@
     "http_request": {
       "version_created": "1.14.3",
       "version_last_modified": "2026.11.2",
-      "last_commit_date": "2026-12-06",
+      "last_commit_date": "2026-12-07",
       "type": [
         "ota",
         "update"
@@ -7689,8 +7689,8 @@
       "has_codeowners": false,
       "codeowners_count": 0,
       "codeowners": [],
-      "open_issues": 2,
-      "open_prs": 5
+      "open_issues": 0,
+      "open_prs": 4
     },
     "htu21d": {
       "version_created": "1.13.1",
@@ -7827,7 +7827,7 @@
     "i2c": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.11.2",
-      "last_commit_date": "2026-12-06",
+      "last_commit_date": "2026-12-07",
       "type": [
         "i2c"
       ],
@@ -7849,7 +7849,7 @@
         "@esphome/core"
       ],
       "open_issues": 1,
-      "open_prs": 2
+      "open_prs": 1
     },
     "i2c_device": {
       "version_created": "2024.10.2",
@@ -9241,7 +9241,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 2
     },
     "lp5562": {
       "version_created": "2026.10.0",
@@ -10752,7 +10752,7 @@
         "@exciton"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "modem": {
       "version_created": "2026.10.1",
@@ -14462,7 +14462,7 @@
     "socket": {
       "version_created": "2021.9.0",
       "version_last_modified": "2026.11.2",
-      "last_commit_date": "2026-12-06",
+      "last_commit_date": "2026-12-07",
       "type": [
         "socket"
       ],
@@ -14476,7 +14476,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 2
     },
     "sonoff_d1": {
       "version_created": "2022.4.0",
@@ -16015,7 +16015,7 @@
     "thermostat": {
       "version_created": "1.15.0",
       "version_last_modified": "2026.11.2",
-      "last_commit_date": "2026-12-06",
+      "last_commit_date": "2026-12-07",
       "type": [
         "climate"
       ],
@@ -16028,8 +16028,8 @@
       "codeowners": [
         "@kbx81"
       ],
-      "open_issues": 2,
-      "open_prs": 2
+      "open_issues": 1,
+      "open_prs": 1
     },
     "time": {
       "version_created": "1.11.0",
@@ -16879,7 +16879,7 @@
         "@kbx81"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "usb_host": {
       "version_created": "2025.5.1",
@@ -16919,7 +16919,7 @@
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 2
     },
     "valve": {
       "version_created": "2024.4.2",
