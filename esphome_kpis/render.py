@@ -21,6 +21,14 @@ def _gh_link(name: str, kind: str, count: int | str) -> str:
     return f'<a href="{_GH_ISSUES.format(q=q)}" target="_blank" rel="noopener">{count}</a>'
 
 
+def _version_key(version: str) -> str:
+    """Zero-pad each dotted part so plain string order matches version order.
+
+    "2023.8.1" -> "00002023.00000008.00000001", which sorts before "2023.12.0".
+    """
+    return ".".join(p.zfill(8) for p in version.split(".")) if version else ""
+
+
 def _row(name: str, data: dict) -> str:
     types = ", ".join(data.get("type", [name]))
     platforms = " ".join(data.get("supported_platforms", [])) or "any"
@@ -30,6 +38,10 @@ def _row(name: str, data: dict) -> str:
     test_count = data.get("test_file_count", 0) or ""
     issues = _gh_link(name, "issue", data.get("open_issues") or "")
     prs = _gh_link(name, "pr", data.get("open_prs") or "")
+
+    created = data.get("version_created") or ""
+    modified = data.get("version_last_modified") or ""
+    last_commit = data.get("last_commit_date") or ""
 
     docs_url = data.get("docs_url")
     name_cell = (
@@ -42,9 +54,9 @@ def _row(name: str, data: dict) -> str:
         f'data-platforms="{platforms}" data-owners="{owners_display}">\n'
         f'  <td>{name_cell}</td>\n'
         f'  <td>{types}</td>\n'
-        f'  <td>{data.get("version_created") or ""}</td>\n'
-        f'  <td>{data.get("version_last_modified") or ""}</td>\n'
-        f'  <td>{data.get("last_commit_date") or ""}</td>\n'
+        f'  <td data-sort="{_version_key(created)}">{created}</td>\n'
+        f'  <td data-sort="{_version_key(modified)}">{modified}</td>\n'
+        f'  <td data-sort="{last_commit}">{last_commit}</td>\n'
         f'  <td>{platforms}</td>\n'
         f'  <td style="text-align:right">{test_count}</td>\n'
         f'  <td style="font-size:0.85em">{owners_display}</td>\n'
@@ -249,10 +261,22 @@ _HTML_TEMPLATE = """\
       ths.forEach(t => t.classList.remove('sort-asc', 'sort-desc'));
       th.classList.add(sortAsc ? 'sort-asc' : 'sort-desc');
       const sorted = rows.slice().sort((a, b) => {{
-        const av = a.cells[i]?.textContent.trim() || '';
-        const bv = b.cells[i]?.textContent.trim() || '';
-        const n = parseFloat(av), m = parseFloat(bv);
-        const cmp = (!isNaN(n) && !isNaN(m)) ? (n - m) : av.localeCompare(bv);
+        const ac = a.cells[i], bc = b.cells[i];
+        // Version and date cells carry a precomputed key that orders correctly
+        // as a plain string (zero-padded versions, ISO dates).
+        if (ac?.dataset.sort !== undefined && bc?.dataset.sort !== undefined) {{
+          const as = ac.dataset.sort, bs = bc.dataset.sort;
+          const cmp = as < bs ? -1 : as > bs ? 1 : 0;
+          return sortAsc ? cmp : -cmp;
+        }}
+        const av = ac?.textContent.trim() || '';
+        const bv = bc?.textContent.trim() || '';
+        // Number() (not parseFloat) so a value is numeric only if the whole
+        // string is; anything else uses a numeric-aware string compare.
+        const n = Number(av), m = Number(bv);
+        const cmp = (av !== '' && bv !== '' && !isNaN(n) && !isNaN(m))
+          ? (n - m)
+          : av.localeCompare(bv, undefined, {{ numeric: true }});
         return sortAsc ? cmp : -cmp;
       }});
       sorted.forEach(r => tbody.appendChild(r));
