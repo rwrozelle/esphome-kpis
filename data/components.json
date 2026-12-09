@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:46:02.115086+00:00",
+  "generated_at": "2026-12-09T15:38:22.948132+00:00",
   "esphome_releases": [
     {
       "tag": "1.1",
@@ -1303,14 +1303,14 @@
     }
   ],
   "issue_stats": {
-    "total_issues": 222,
-    "known_issues": 164,
+    "total_issues": 221,
+    "known_issues": 165,
     "new_comp_issues": 0,
-    "unattr_issues": 58,
-    "total_prs": 441,
-    "known_prs": 310,
-    "new_comp_prs": 102,
-    "unattr_prs": 29
+    "unattr_issues": 56,
+    "total_prs": 456,
+    "known_prs": 322,
+    "new_comp_prs": 103,
+    "unattr_prs": 31
   },
   "components": {
     "a01nyub": {
@@ -2116,7 +2116,7 @@
         "@esphome/core"
       ],
       "open_issues": 1,
-      "open_prs": 5
+      "open_prs": 6
     },
     "aqi": {
       "version_created": "2025.12.1",
@@ -3241,7 +3241,7 @@
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 2
     },
     "bmp085": {
       "version_created": "1.13.1",
@@ -5697,7 +5697,7 @@
     "esp32": {
       "version_created": "2021.9.1",
       "version_last_modified": "2026.11.2",
-      "last_commit_date": "2026-12-07",
+      "last_commit_date": "2026-12-09",
       "type": [
         "platform"
       ],
@@ -5712,8 +5712,8 @@
       "codeowners": [
         "@esphome/core"
       ],
-      "open_issues": 59,
-      "open_prs": 9
+      "open_issues": 58,
+      "open_prs": 10
     },
     "esp32_ble": {
       "version_created": "1.19.0",
@@ -7280,7 +7280,7 @@
         "@JosVanEijndhoven"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "he60r": {
       "version_created": "2023.12.0",
@@ -7691,8 +7691,8 @@
       "has_codeowners": false,
       "codeowners_count": 0,
       "codeowners": [],
-      "open_issues": 0,
-      "open_prs": 4
+      "open_issues": 1,
+      "open_prs": 5
     },
     "htu21d": {
       "version_created": "1.13.1",
@@ -8749,7 +8749,7 @@
     "ld2420": {
       "version_created": "2023.10.6",
       "version_last_modified": "2026.11.2",
-      "last_commit_date": "2026-12-07",
+      "last_commit_date": "2026-12-09",
       "type": [
         "sensor"
       ],
@@ -8764,7 +8764,7 @@
         "@GelidusResearch"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 2
     },
     "ld2450": {
       "version_created": "2025.2.1",
@@ -8980,7 +8980,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 5
+      "open_prs": 6
     },
     "lightwaverf": {
       "version_created": "2023.9.0",
@@ -10157,7 +10157,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "media_player": {
       "version_created": "2022.6.0",
@@ -10487,7 +10487,7 @@
       "codeowners": [
         "@clydebarrow"
       ],
-      "open_issues": 4,
+      "open_issues": 5,
       "open_prs": 4
     },
     "mipi_spi": {
@@ -10508,7 +10508,7 @@
         "@clydebarrow"
       ],
       "open_issues": 2,
-      "open_prs": 3
+      "open_prs": 4
     },
     "mistral_ir": {
       "version_created": "2026.10.0",
@@ -11539,7 +11539,7 @@
       "codeowners": [
         "@esphome/core"
       ],
-      "open_issues": 2,
+      "open_issues": 3,
       "open_prs": 4
     },
     "output": {
@@ -15735,7 +15735,7 @@
         "@remcom"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 4
     },
     "tc74": {
       "version_created": "2024.10.0",
@@ -16840,7 +16840,7 @@
         "@jesserockz"
       ],
       "open_issues": 1,
-      "open_prs": 0
+      "open_prs": 1
     },
     "uponor_smatrix": {
       "version_created": "2024.2.1",
@@ -16900,7 +16900,7 @@
         "@ab-tools"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "usb_cdc_acm": {
       "version_created": "2025.11.5",
@@ -16962,7 +16962,7 @@
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 3
     },
     "valve": {
       "version_created": "2024.4.2",
@@ -17326,7 +17326,7 @@
         "@clydebarrow"
       ],
       "open_issues": 1,
-      "open_prs": 0
+      "open_prs": 1
     },
     "waveshare_io_ch32v003": {
       "version_created": "2026.6.3",
@@ -17369,7 +17369,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 3,
-      "open_prs": 11
+      "open_prs": 13
     },
     "web_server_base": {
       "version_created": "1.13.6",
@@ -17388,7 +17388,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 2
     },
     "web_server_idf": {
       "version_created": "2023.7.0",
