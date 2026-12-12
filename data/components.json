@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:46:40.172785+00:00",
+  "generated_at": "2026-12-12T17:28:26.523500+00:00",
   "esphome_releases": [
     {
       "tag": "1.1",
@@ -1307,14 +1307,14 @@
     }
   ],
   "issue_stats": {
-    "total_issues": 224,
+    "total_issues": 226,
     "known_issues": 167,
     "new_comp_issues": 0,
-    "unattr_issues": 57,
-    "total_prs": 497,
-    "known_prs": 346,
-    "new_comp_prs": 112,
-    "unattr_prs": 39
+    "unattr_issues": 59,
+    "total_prs": 508,
+    "known_prs": 353,
+    "new_comp_prs": 113,
+    "unattr_prs": 42
   },
   "components": {
     "a01nyub": {
@@ -3229,8 +3229,8 @@
     },
     "bmi270": {
       "version_created": "2026.6.1",
-      "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-11-30",
+      "version_last_modified": "2026.11.3",
+      "last_commit_date": "2026-12-12",
       "type": [
         "motion",
         "sensor"
@@ -3245,7 +3245,7 @@
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 1
     },
     "bmp085": {
       "version_created": "1.13.1",
@@ -3832,8 +3832,8 @@
     },
     "cc1101": {
       "version_created": "2025.11.3",
-      "version_last_modified": "2026.11.1",
-      "last_commit_date": "2026-12-01",
+      "version_last_modified": "2026.11.3",
+      "last_commit_date": "2026-12-12",
       "type": [
         "rf"
       ],
@@ -3847,8 +3847,8 @@
         "@gabest11",
         "@lygris"
       ],
-      "open_issues": 2,
-      "open_prs": 3
+      "open_issues": 1,
+      "open_prs": 2
     },
     "ccs811": {
       "version_created": "1.13.1",
@@ -5559,7 +5559,7 @@
       "codeowners": [
         "@esphome/core"
       ],
-      "open_issues": 2,
+      "open_issues": 3,
       "open_prs": 19
     },
     "es7210": {
@@ -5716,8 +5716,8 @@
       "codeowners": [
         "@esphome/core"
       ],
-      "open_issues": 57,
-      "open_prs": 10
+      "open_issues": 58,
+      "open_prs": 11
     },
     "esp32_ble": {
       "version_created": "1.19.0",
@@ -5940,7 +5940,7 @@
       "codeowners": [
         "@swoboda1337"
       ],
-      "open_issues": 1,
+      "open_issues": 0,
       "open_prs": 4
     },
     "esp32_power_management": {
@@ -6171,7 +6171,7 @@
         "@jesserockz"
       ],
       "open_issues": 1,
-      "open_prs": 0
+      "open_prs": 1
     },
     "ethernet": {
       "version_created": "1.13.1",
@@ -6497,7 +6497,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 4
     },
     "filesystem": {
       "version_created": "2026.11.2",
@@ -7508,7 +7508,7 @@
       "codeowners": [
         "@zweckj"
       ],
-      "open_issues": 1,
+      "open_issues": 2,
       "open_prs": 3
     },
     "homeassistant": {
@@ -8944,7 +8944,7 @@
         "@kuba2k2"
       ],
       "open_issues": 0,
-      "open_prs": 8
+      "open_prs": 9
     },
     "libretiny_pwm": {
       "version_created": "2023.8.3",
@@ -8984,7 +8984,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 6
+      "open_prs": 7
     },
     "lightwaverf": {
       "version_created": "2023.9.0",
@@ -9118,7 +9118,7 @@
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "lm75b": {
       "version_created": "2025.10.0",
@@ -10529,7 +10529,7 @@
       "codeowners": [
         "@clydebarrow"
       ],
-      "open_issues": 5,
+      "open_issues": 4,
       "open_prs": 4
     },
     "mipi_spi": {
@@ -10934,7 +10934,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 2
     },
     "mpl3115a2": {
       "version_created": "2022.9.1",
@@ -11380,7 +11380,7 @@
         "@tomaszduda23"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 4
     },
     "ns2009": {
       "version_created": "2026.9.1",
@@ -11521,7 +11521,7 @@
         "@mrene"
       ],
       "open_issues": 1,
-      "open_prs": 0
+      "open_prs": 1
     },
     "openthread_info": {
       "version_created": "2025.6.0",
@@ -12913,7 +12913,7 @@
       "has_codeowners": false,
       "codeowners_count": 0,
       "codeowners": [],
-      "open_issues": 1,
+      "open_issues": 0,
       "open_prs": 1
     },
     "renogy_inverter_ble": {
@@ -14561,7 +14561,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 4
+      "open_prs": 5
     },
     "sonoff_d1": {
       "version_created": "2022.4.0",
@@ -14760,7 +14760,7 @@
         "@esphome/core"
       ],
       "open_issues": 1,
-      "open_prs": 1
+      "open_prs": 2
     },
     "spi_device": {
       "version_created": "2023.9.0",
@@ -17368,7 +17368,7 @@
       "codeowners": [
         "@clydebarrow"
       ],
-      "open_issues": 1,
+      "open_issues": 2,
       "open_prs": 1
     },
     "waveshare_io_ch32v003": {
@@ -17431,12 +17431,12 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 3
     },
     "web_server_idf": {
       "version_created": "2023.7.0",
-      "version_last_modified": "2026.11.2",
-      "last_commit_date": "2026-12-07",
+      "version_last_modified": "2026.11.3",
+      "last_commit_date": "2026-12-12",
       "type": [
         "web_server"
       ],
@@ -17452,7 +17452,7 @@
         "@dentra"
       ],
       "open_issues": 1,
-      "open_prs": 1
+      "open_prs": 2
     },
     "weikai": {
       "version_created": "2024.4.2",
@@ -17589,7 +17589,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 1,
-      "open_prs": 6
+      "open_prs": 7
     },
     "wifi_info": {
       "version_created": "1.13.1",
