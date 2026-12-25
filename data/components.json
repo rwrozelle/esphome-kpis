@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:34:19.410275+00:00",
+  "generated_at": "2026-12-25T09:37:58.470813+00:00",
   "esphome_releases": [
     {
       "tag": "1.1",
@@ -1319,14 +1319,14 @@
     }
   ],
   "issue_stats": {
-    "total_issues": 229,
-    "known_issues": 176,
+    "total_issues": 226,
+    "known_issues": 172,
     "new_comp_issues": 0,
-    "unattr_issues": 53,
-    "total_prs": 507,
-    "known_prs": 364,
-    "new_comp_prs": 120,
-    "unattr_prs": 23
+    "unattr_issues": 54,
+    "total_prs": 529,
+    "known_prs": 383,
+    "new_comp_prs": 122,
+    "unattr_prs": 24
   },
   "components": {
     "a01nyub": {
@@ -1575,7 +1575,7 @@
         "@angelnu"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "ade7953_i2c": {
       "version_created": "2023.11.0",
@@ -1690,6 +1690,25 @@
       ],
       "open_issues": 0,
       "open_prs": 0
+    },
+    "aes_ccm": {
+      "version_created": "2026.12.2",
+      "version_last_modified": "2026.12.2",
+      "last_commit_date": "2026-12-24",
+      "type": [
+        "aes_ccm"
+      ],
+      "docs_url": null,
+      "supported_platforms": [],
+      "has_tests": true,
+      "test_file_count": 2,
+      "has_codeowners": true,
+      "codeowners_count": 1,
+      "codeowners": [
+        "@RaHehl"
+      ],
+      "open_issues": 0,
+      "open_prs": 1
     },
     "ags10": {
       "version_created": "2024.3.0",
@@ -2132,7 +2151,7 @@
         "@esphome/core"
       ],
       "open_issues": 1,
-      "open_prs": 12
+      "open_prs": 13
     },
     "aqi": {
       "version_created": "2025.12.1",
@@ -2917,8 +2936,8 @@
     },
     "ble_device_base": {
       "version_created": "2026.7.2",
-      "version_last_modified": "2026.11.3",
-      "last_commit_date": "2026-12-15",
+      "version_last_modified": "2026.12.2",
+      "last_commit_date": "2026-12-24",
       "type": [
         "ble_device_base"
       ],
@@ -3425,7 +3444,7 @@
         "@latonita"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "bmp581": {
       "version_created": "2023.8.1",
@@ -3665,8 +3684,8 @@
     },
     "bthome_mithermometer": {
       "version_created": "2025.12.5",
-      "version_last_modified": "2026.11.3",
-      "last_commit_date": "2026-12-13",
+      "version_last_modified": "2026.12.2",
+      "last_commit_date": "2026-12-24",
       "type": [
         "sensor"
       ],
@@ -3757,7 +3776,7 @@
         "@DT-art1"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 3
     },
     "canbus": {
       "version_created": "1.16.0",
@@ -5159,7 +5178,7 @@
         "@tomwellnitz"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "ds3231": {
       "version_created": "2026.10.0",
@@ -5728,8 +5747,8 @@
       "codeowners": [
         "@esphome/core"
       ],
-      "open_issues": 61,
-      "open_prs": 8
+      "open_issues": 58,
+      "open_prs": 9
     },
     "esp32_ble": {
       "version_created": "1.19.0",
@@ -5752,7 +5771,7 @@
         "@Rapsssito"
       ],
       "open_issues": 0,
-      "open_prs": 8
+      "open_prs": 9
     },
     "esp32_ble_beacon": {
       "version_created": "1.13.1",
@@ -6865,7 +6884,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 4
     },
     "gpio_expander": {
       "version_created": "2024.9.1",
@@ -7930,7 +7949,7 @@
         "@jesserockz"
       ],
       "open_issues": 4,
-      "open_prs": 9
+      "open_prs": 10
     },
     "i2s_clockless_led_strip": {
       "version_created": "2026.10.0",
@@ -8177,7 +8196,7 @@
         "@mreditor97"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "ina2xx_base": {
       "version_created": "2024.5.1",
@@ -10658,7 +10677,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 2
     },
     "mk2pvrouter": {
       "version_created": "2026.8.2",
@@ -12836,7 +12855,7 @@
       "codeowners": [
         "@glmnet"
       ],
-      "open_issues": 1,
+      "open_issues": 0,
       "open_prs": 0
     },
     "rc522_i2c": {
@@ -12947,7 +12966,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 1,
-      "open_prs": 2
+      "open_prs": 4
     },
     "remote_receiver": {
       "version_created": "1.13.1",
@@ -12986,7 +13005,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 0,
-      "open_prs": 4
+      "open_prs": 5
     },
     "renogy_inverter_ble": {
       "version_created": "2026.10.0",
@@ -13262,7 +13281,7 @@
       "codeowners": [
         "@Papa-DMan"
       ],
-      "open_issues": 1,
+      "open_issues": 0,
       "open_prs": 2
     },
     "rp2040_pwm": {
@@ -13401,7 +13420,7 @@
     "rtttl": {
       "version_created": "1.15.0",
       "version_last_modified": "2026.12.2",
-      "last_commit_date": "2026-12-20",
+      "last_commit_date": "2026-12-24",
       "type": [
         "output",
         "speaker"
@@ -13988,8 +14007,8 @@
       "has_codeowners": false,
       "codeowners_count": 0,
       "codeowners": [],
-      "open_issues": 0,
-      "open_prs": 0
+      "open_issues": 1,
+      "open_prs": 1
     },
     "sensirion_common": {
       "version_created": "2022.4.0",
@@ -15683,7 +15702,7 @@
     "sx126x": {
       "version_created": "2025.7.0",
       "version_last_modified": "2026.12.2",
-      "last_commit_date": "2026-12-20",
+      "last_commit_date": "2026-12-24",
       "type": [
         "rf"
       ],
@@ -16618,7 +16637,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "tsl2591": {
       "version_created": "2021.8.0",
@@ -17042,7 +17061,7 @@
     "usb_host": {
       "version_created": "2025.5.1",
       "version_last_modified": "2026.12.2",
-      "last_commit_date": "2026-12-20",
+      "last_commit_date": "2026-12-25",
       "type": [
         "usb"
       ],
@@ -17051,14 +17070,14 @@
         "esp32"
       ],
       "has_tests": true,
-      "test_file_count": 2,
+      "test_file_count": 3,
       "has_codeowners": true,
       "codeowners_count": 1,
       "codeowners": [
         "@clydebarrow"
       ],
       "open_issues": 0,
-      "open_prs": 5
+      "open_prs": 6
     },
     "usb_uart": {
       "version_created": "2025.5.1",
@@ -17077,7 +17096,7 @@
         "@clydebarrow"
       ],
       "open_issues": 1,
-      "open_prs": 1
+      "open_prs": 2
     },
     "valve": {
       "version_created": "2024.4.2",
@@ -17996,8 +18015,8 @@
     },
     "xiaomi_ble": {
       "version_created": "1.13.1",
-      "version_last_modified": "2026.11.3",
-      "last_commit_date": "2026-12-13",
+      "version_last_modified": "2026.12.2",
+      "last_commit_date": "2026-12-24",
       "type": [
         "bluetooth"
       ],
@@ -18013,8 +18032,8 @@
     },
     "xiaomi_body_scale": {
       "version_created": "2026.9.1",
-      "version_last_modified": "2026.11.3",
-      "last_commit_date": "2026-12-13",
+      "version_last_modified": "2026.12.2",
+      "last_commit_date": "2026-12-24",
       "type": [
         "sensor"
       ],
@@ -18259,8 +18278,8 @@
     },
     "xiaomi_mccgq02hl": {
       "version_created": "2026.10.0",
-      "version_last_modified": "2026.11.3",
-      "last_commit_date": "2026-12-13",
+      "version_last_modified": "2026.12.2",
+      "last_commit_date": "2026-12-24",
       "type": [
         "binary_sensor"
       ],
