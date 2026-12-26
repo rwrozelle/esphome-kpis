@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:37:58.470813+00:00",
+  "generated_at": "2026-12-26T09:11:07.461936+00:00",
   "esphome_releases": [
     {
       "tag": "1.1",
@@ -1319,13 +1319,13 @@
     }
   ],
   "issue_stats": {
-    "total_issues": 226,
-    "known_issues": 172,
+    "total_issues": 228,
+    "known_issues": 173,
     "new_comp_issues": 0,
-    "unattr_issues": 54,
-    "total_prs": 529,
-    "known_prs": 383,
-    "new_comp_prs": 122,
+    "unattr_issues": 55,
+    "total_prs": 531,
+    "known_prs": 384,
+    "new_comp_prs": 123,
     "unattr_prs": 24
   },
   "components": {
@@ -2137,7 +2137,7 @@
     "api": {
       "version_created": "1.13.1",
       "version_last_modified": "2026.12.2",
-      "last_commit_date": "2026-12-20",
+      "last_commit_date": "2026-12-25",
       "type": [
         "api"
       ],
@@ -2172,7 +2172,7 @@
         "@ximex"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "aranet": {
       "version_created": "2026.10.0",
@@ -2396,7 +2396,7 @@
         "@descipher"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 1
     },
     "audio": {
       "version_created": "2024.10.1",
@@ -2747,7 +2747,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "bk72xx": {
       "version_created": "2023.8.3",
@@ -4128,7 +4128,7 @@
     "const": {
       "version_created": "2025.4.1",
       "version_last_modified": "2026.12.2",
-      "last_commit_date": "2026-12-24",
+      "last_commit_date": "2026-12-25",
       "type": [
         "const"
       ],
@@ -4247,7 +4247,7 @@
         "@balrog-kun"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "cse7761": {
       "version_created": "2021.11.1",
@@ -4720,7 +4720,7 @@
         "@jesserockz",
         "@rfdarter"
       ],
-      "open_issues": 0,
+      "open_issues": 1,
       "open_prs": 0
     },
     "debug": {
@@ -4770,7 +4770,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 2,
-      "open_prs": 2
+      "open_prs": 3
     },
     "delonghi": {
       "version_created": "2022.5.0",
@@ -5178,7 +5178,7 @@
         "@tomwellnitz"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 3
     },
     "ds3231": {
       "version_created": "2026.10.0",
@@ -5219,7 +5219,7 @@
         "@PolarGoose"
       ],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "duco": {
       "version_created": "2026.10.1",
@@ -5875,7 +5875,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 2,
-      "open_prs": 11
+      "open_prs": 10
     },
     "esp32_camera_web_server": {
       "version_created": "2021.11.1",
@@ -7566,8 +7566,8 @@
     },
     "homeassistant": {
       "version_created": "1.13.1",
-      "version_last_modified": "2026.11.3",
-      "last_commit_date": "2026-12-12",
+      "version_last_modified": "2026.12.2",
+      "last_commit_date": "2026-12-25",
       "type": [
         "binary_sensor",
         "button",
@@ -8215,7 +8215,7 @@
         "@latonita"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "ina2xx_i2c": {
       "version_created": "2024.5.1",
@@ -9364,7 +9364,7 @@
     "lr2021": {
       "version_created": "2026.12.1",
       "version_last_modified": "2026.12.2",
-      "last_commit_date": "2026-12-20",
+      "last_commit_date": "2026-12-25",
       "type": [
         "packet_interface"
       ],
@@ -9482,7 +9482,7 @@
         "@clydebarrow"
       ],
       "open_issues": 1,
-      "open_prs": 12
+      "open_prs": 11
     },
     "lzss": {
       "version_created": "2026.11.1",
@@ -10329,7 +10329,7 @@
         "@kahrendt"
       ],
       "open_issues": 3,
-      "open_prs": 6
+      "open_prs": 5
     },
     "micronova": {
       "version_created": "2023.11.0",
@@ -10523,7 +10523,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 2
     },
     "mipi_csi": {
       "version_created": "2026.11.2",
@@ -10583,7 +10583,7 @@
         "@clydebarrow"
       ],
       "open_issues": 3,
-      "open_prs": 3
+      "open_prs": 2
     },
     "mipi_spi": {
       "version_created": "2025.5.0",
@@ -10603,7 +10603,7 @@
         "@clydebarrow"
       ],
       "open_issues": 3,
-      "open_prs": 4
+      "open_prs": 3
     },
     "mistral_ir": {
       "version_created": "2026.10.0",
@@ -11452,7 +11452,7 @@
         "@tomaszduda23"
       ],
       "open_issues": 1,
-      "open_prs": 2
+      "open_prs": 4
     },
     "ns2009": {
       "version_created": "2026.9.1",
@@ -11488,7 +11488,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 0,
-      "open_prs": 1
+      "open_prs": 0
     },
     "number": {
       "version_created": "1.20.0",
@@ -12048,7 +12048,7 @@
       "codeowners": [
         "@martinsah"
       ],
-      "open_issues": 1,
+      "open_issues": 0,
       "open_prs": 0
     },
     "pipsolar": {
@@ -13282,7 +13282,7 @@
         "@Papa-DMan"
       ],
       "open_issues": 0,
-      "open_prs": 2
+      "open_prs": 1
     },
     "rp2040_pwm": {
       "version_created": "2022.10.1",
@@ -13944,7 +13944,7 @@
         "@martgras"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "sen6x": {
       "version_created": "2026.2.3",
@@ -14046,7 +14046,7 @@
         "@esphome/core"
       ],
       "open_issues": 0,
-      "open_prs": 4
+      "open_prs": 3
     },
     "serial_proxy": {
       "version_created": "2026.3.0",
@@ -14947,7 +14947,7 @@
         "@martgras"
       ],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "ssd1306_base": {
       "version_created": "1.13.1",
@@ -15702,7 +15702,7 @@
     "sx126x": {
       "version_created": "2025.7.0",
       "version_last_modified": "2026.12.2",
-      "last_commit_date": "2026-12-24",
+      "last_commit_date": "2026-12-25",
       "type": [
         "rf"
       ],
@@ -16739,7 +16739,7 @@
         "@ssieb"
       ],
       "open_issues": 1,
-      "open_prs": 6
+      "open_prs": 5
     },
     "tx20": {
       "version_created": "1.14.0",
@@ -17033,7 +17033,7 @@
       "codeowners": [
         "@ab-tools"
       ],
-      "open_issues": 0,
+      "open_issues": 1,
       "open_prs": 1
     },
     "usb_cdc_acm": {
@@ -17565,7 +17565,7 @@
         "@DrCoolZic"
       ],
       "open_issues": 0,
-      "open_prs": 3
+      "open_prs": 2
     },
     "weikai_i2c": {
       "version_created": "2024.4.2",
@@ -18549,7 +18549,7 @@
         "@tomaszduda23"
       ],
       "open_issues": 0,
-      "open_prs": 7
+      "open_prs": 8
     },
     "zephyr_ble_server": {
       "version_created": "2025.10.2",
@@ -18568,7 +18568,7 @@
       "codeowners_count": 0,
       "codeowners": [],
       "open_issues": 0,
-      "open_prs": 0
+      "open_prs": 1
     },
     "zephyr_coredump": {
       "version_created": "2026.10.0",
